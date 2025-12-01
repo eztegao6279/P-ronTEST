@@ -1,0 +1,31 @@
+﻿@page "{id:int?}"
+@model PäronTEST.Pages.Warehouses.DeleteModel
+
+@{
+    ViewData["Title"] = "Ta Bort";
+}
+
+<h3>Är du säker på att du vill ta bort detta?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Warehouse.WarehouseNumber)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Warehouse.WarehouseNumber)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Warehouse.City)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Warehouse.City)
+        </dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="Warehouse.Id" />
+        <input type="submit" value="Ta Bort" class="btn btn-danger" /> |
+        <a asp-page="./Index">Tillbaka Till Listan</a>
+    </form>
+</div>

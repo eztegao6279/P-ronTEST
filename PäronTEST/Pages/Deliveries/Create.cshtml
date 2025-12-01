@@ -1,0 +1,57 @@
+﻿@page
+@model Paron.Pages.Deliveries.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Skapa</h1>
+
+<h4>Leverans</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Delivery.Date" class="control-label"></label>
+                <input asp-for="Delivery.Date" class="form-control" />
+                <span asp-validation-for="Delivery.Date" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Delivery.Product" class="control-label">Produkt:</label>
+                <select asp-for="Delivery.Product" asp-items="Model.ProductNames" class="form-control"></select>
+                <span asp-validation-for="Delivery.Product" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Delivery.Warehouse" class="control-label">Till/Från:</label>
+                <select asp-for="Delivery.Warehouse" asp-items="Model.WarehouseNames" class="form-control"></select>
+                <span asp-validation-for="Delivery.Warehouse" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Delivery.Amount" class="control-label"></label>
+                <input asp-for="Delivery.Amount" class="form-control" />
+                <span asp-validation-for="Delivery.Amount" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Delivery.Note" class="control-label"></label>
+                <input asp-for="Delivery.Note" class="form-control" />
+                <span asp-validation-for="Delivery.Note" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Skapa" class="btn btn-primary" style="background-color: #5cc191;" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

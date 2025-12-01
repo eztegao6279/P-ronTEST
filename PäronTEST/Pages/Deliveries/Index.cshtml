@@ -1,0 +1,60 @@
+﻿@page
+@model Paron.Pages.Deliveries.IndexModel
+
+@{
+    ViewData["Title"] = "In- och utleverans";
+}
+
+<h1>In- och utleverans</h1>
+
+<p>
+    <a asp-page="Create">Skapa Ny</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Delivery[0].Date)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Delivery[0].Product)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Delivery[0].Warehouse)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Delivery[0].Amount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Delivery[0].Note)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Delivery) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Date)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Product)
+            </td>
+            <td>
+                    @Html.DisplayFor(modelItem => item.Warehouse)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Amount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Note)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Redigera</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Detaljer</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Ta Bort</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

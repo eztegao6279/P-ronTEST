@@ -1,0 +1,50 @@
+﻿@page
+@model PäronTEST.Pages.Balances.IndexModel
+
+@{
+    ViewData["Title"] = "Lagersaldon";
+}
+
+<h1>Lagersaldon</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                <a asp-page-handler="Sort" asp-route-sortOrder="@Model.ProductSort" class="sort-button">
+                    @Html.DisplayNameFor(model => model.Balance[0].Product)
+                    <span class="sort-symbol">@Html.Raw("&#x21C5;")</span>
+                </a>
+            </th>
+            <th>
+                <a asp-page-handler="Sort" asp-route-sortOrder="@Model.WarehouseSort" class="sort-button">
+                    @Html.DisplayNameFor(model => model.Balance[0].Warehouse)
+                    <span class="sort-symbol">@Html.Raw("&#x21C5;")</span>
+                </a>
+            </th>
+            <th>
+                <a asp-page-handler="Sort" asp-route-sortOrder="@Model.AmountSort" class="sort-button">
+                    @Html.DisplayNameFor(model => model.Balance[0].Amount)
+                    <span class="sort-symbol">@Html.Raw("&#x21C5;")</span>
+                </a>
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Balance)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Product)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Warehouse)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Amount)
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

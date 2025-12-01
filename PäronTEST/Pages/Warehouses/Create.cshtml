@@ -1,0 +1,39 @@
+﻿@page
+@model PäronTEST.Pages.Warehouses.CreateModel
+
+@{
+    ViewData["Title"] = "Skapa";
+}
+
+<h1>Skapa</h1>
+
+<h4>Färdigvarulager</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Warehouse.WarehouseNumber" class="control-label"></label>
+                <input asp-for="Warehouse.WarehouseNumber" class="form-control" />
+                <span asp-validation-for="Warehouse.WarehouseNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Warehouse.City" class="control-label"></label>
+                <input asp-for="Warehouse.City" class="form-control" />
+                <span asp-validation-for="Warehouse.City" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Skapa" class="btn btn-primary" style="background-color: #5cc191;" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Tillbaka Till Listan</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

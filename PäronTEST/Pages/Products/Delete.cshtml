@@ -1,0 +1,38 @@
+﻿@page "{id:int?}"
+@model Paron.Pages.Products.DeleteModel
+
+@{
+    ViewData["Title"] = "Ta Bort";
+}
+
+
+<h3>Är du säker på att du vill ta bort detta?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Product.ProductNumber)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Product.ProductNumber)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Product.Name)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Product.Name)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Product.Price)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Product.Price)
+        </dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="Product.Id" />
+        <input type="submit" value="Ta Bort" class="btn btn-danger" /> |
+        <a asp-page="./Index">Tillbaka Till Listan</a>
+    </form>
+</div>

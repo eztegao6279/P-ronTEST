@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Päron AB</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/PäronTEST.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/stylish.css" />
+
+<style>
+    body {
+        display: flex;
+    }
+
+    header {
+        width: 280px; /* Set the width of the header */
+        background-color: #e0fae0; /* Set a background color for the header */
+    }
+
+    #content {
+        flex: 1; /* Allow the content to take up the remaining space */
+        padding-left: 15px; /* Add some left padding to separate it from the sidebar */
+    }
+
+    /* Optional: Adjust styles for a more appealing look */
+    nav {
+        border-right: 1px solid #dee2e6; /* Add a border to the right of the sidebar */
+        height: 100vh; /* Make the sidebar take up the full height of the viewport */
+    }
+
+    .navbar-brand {
+        margin-bottom: 0; /* Remove margin bottom for the brand */
+    display: inline-flex;
+
+    }
+
+    .navbar-brand {
+    padding-top: 2.3125rem;
+    padding-bottom: 0.3125rem;
+    margin-right: 1rem;
+    font-size: 2.25rem;
+    text-decoration: none;
+    white-space: nowrap;
+    margin-left: 20px;
+    font-weight: 900;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+    font-size: x-large;
+    margin-left: 30px;
+    font-weight: 800;
+    color: white;
+    
+}
+
+.nav-link{
+    color: #5cc191;
+}
+
+
+
+</style>
+</head>
+
+<body>
+    <header>
+        <nav class="wrapper d-flex align-items-stretch" id = "sidebar" style="position: fixed; width: 280px;">
+            <div class="container">
+                <a class="navbar-brand" id = "brand" asp-area="" asp-page="/Index">
+                    <img src="https://cdn3.iconfinder.com/data/icons/fruits-8/512/pear-512.png" width="40" height="40"
+                        class="d-inline-block align-top" alt="">
+                    <p style= "color: #5cc191">PäronLog </p>  </a>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="sidebarContent">
+                    <ul class="navbar-nav flex-grow-1 ">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Index">Hem</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Balances/Index">Lagersaldon</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Deliveries/Index">In- och
+                                utleverans</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Products/Index">Produkter</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Warehouses/Index">Färdigvarulager</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="b-example-divider"></div>
+    <div class="container" id="content">
+        <main role="main" class="p-4 p-md-5 pt-5">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2024 - Päron AB
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

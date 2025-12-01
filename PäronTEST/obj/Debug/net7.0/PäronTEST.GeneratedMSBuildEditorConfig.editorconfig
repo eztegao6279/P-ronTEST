@@ -1,0 +1,111 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PäronTEST
+build_property.RootNamespace = PäronTEST
+build_property.ProjectDir = /Users/alanbatti/Projects/PäronTEST/PäronTEST/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/alanbatti/Projects/PäronTEST/PäronTEST
+build_property._RazorSourceGeneratorDebug = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvSWRlbnRpdHkvUGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Balances/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQmFsYW5jZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Deliveries/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGVsaXZlcmllcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Deliveries/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGVsaXZlcmllcy9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Deliveries/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGVsaXZlcmllcy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Deliveries/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGVsaXZlcmllcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Deliveries/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGVsaXZlcmllcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Products/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdHMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Products/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdHMvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Products/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdHMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Products/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdHMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Products/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Warehouses/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvV2FyZWhvdXNlcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Warehouses/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvV2FyZWhvdXNlcy9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Warehouses/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvV2FyZWhvdXNlcy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Warehouses/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvV2FyZWhvdXNlcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Warehouses/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvV2FyZWhvdXNlcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alanbatti/Projects/PäronTEST/PäronTEST/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-h71nw2eso1
